@@ -1,1 +1,33 @@
-{}
+{
+  "name": "Manhwa Tower Repo",
+  "badgeLabel": "MT",
+  "signingKey": "87462c3bb726e39f076634c2c5c0dd078536d68531aa0379943bb711d7035f2a",
+  "contact": {
+    "website": "https://github.com/agmare/extensions"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Manhwa Tower",
+        "packageName": "eu.kanade.tachiyomi.extension.fa.manhwatower",
+        "resources": {
+          "apkUrl": "https://github.com/agmare/extensions/releases/download/bca1f55/tachiyomi-fa.manhwatower-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/agmare/extensions-source@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/agmare/extensions/releases/download/bca1f55/tachiyomi-fa.manhwatower-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "9070000071698903196",
+            "name": "Manhwa Tower",
+            "language": "fa",
+            "homeUrl": "https://mt98.ir"
+          }
+        ]
+      }
+    ]
+  }
+}
