@@ -11,13 +11,13 @@
         "name": "Manhwa Tower",
         "packageName": "eu.kanade.tachiyomi.extension.fa.manhwatower",
         "resources": {
-          "apkUrl": "https://github.com/agmare/extensions/releases/download/a84f459/tachiyomi-fa.manhwatower-v1.6.4.apk",
+          "apkUrl": "https://github.com/agmare/extensions/releases/download/76c9b11/tachiyomi-fa.manhwatower-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/agmare/extensions-source@main/src/fa/manhwatower/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/agmare/extensions/releases/download/a84f459/tachiyomi-fa.manhwatower-v1.6.4.jar"
+          "jarUrl": "https://github.com/agmare/extensions/releases/download/76c9b11/tachiyomi-fa.manhwatower-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
