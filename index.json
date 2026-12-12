@@ -8,6 +8,27 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "Mangariom",
+        "packageName": "eu.kanade.tachiyomi.extension.fa.mangariom",
+        "resources": {
+          "apkUrl": "https://github.com/agmare/extensions/releases/download/d627ab1/tachiyomi-fa.mangariom-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/agmare/extensions-source@main/src/fa/mangariom/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/agmare/extensions/releases/download/d627ab1/tachiyomi-fa.mangariom-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6282110875393400947",
+            "name": "Mangariom",
+            "language": "fa",
+            "homeUrl": "https://mangariom.top"
+          }
+        ]
+      },
+      {
         "name": "Manhwa Tower",
         "packageName": "eu.kanade.tachiyomi.extension.fa.manhwatower",
         "resources": {
