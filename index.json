@@ -11,13 +11,13 @@
         "name": "Mangariom",
         "packageName": "eu.kanade.tachiyomi.extension.fa.mangariom",
         "resources": {
-          "apkUrl": "https://github.com/agmare/extensions/releases/download/74d85b7/tachiyomi-fa.mangariom-v1.6.3.apk",
+          "apkUrl": "https://github.com/agmare/extensions/releases/download/b4e4b7f/tachiyomi-fa.mangariom-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/agmare/extensions-source@main/src/fa/mangariom/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/agmare/extensions/releases/download/74d85b7/tachiyomi-fa.mangariom-v1.6.3.jar"
+          "jarUrl": "https://github.com/agmare/extensions/releases/download/b4e4b7f/tachiyomi-fa.mangariom-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
